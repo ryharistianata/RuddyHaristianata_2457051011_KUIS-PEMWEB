@@ -1,0 +1,51 @@
+body{
+    font-family: Arial;
+    background-color: #e6f2e6;
+}
+
+.container{
+    width: 320px;
+    background: white;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.gambar{
+    width: 240px;
+    margin-bottom: 20px;
+}
+
+h2{
+    color: #2e7d32;
+}
+
+p{
+    font-size: 12px;
+    color: gray;
+}
+
+label{
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+}
+
+input{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
